@@ -1,0 +1,43 @@
+=============================================
+        IR VISITOR COUNTER
+=============================================
+System started successfully.
+E - Entry
+X - Exit
+Q - Quit
+=============================================
+
+Enter sensor event: E
+Entry detected!
+Current visitors: 1
+---------------------------------------------
+
+Enter sensor event: E
+Entry detected!
+Current visitors: 2
+---------------------------------------------
+
+Enter sensor event: E
+Entry detected!
+Current visitors: 3
+---------------------------------------------
+
+Enter sensor event: X
+Exit detected!
+Current visitors: 2
+---------------------------------------------
+
+Enter sensor event: E
+Entry detected!
+Current visitors: 3
+---------------------------------------------
+
+Enter sensor event: X
+Exit detected!
+Current visitors: 2
+---------------------------------------------
+
+Enter sensor event: Q
+
+System stopped.
+Final visitor count: 2
